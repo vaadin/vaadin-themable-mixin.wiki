@@ -1,6 +1,6 @@
 ## Global Style Scope
 
-On a regular website, all elements are inside the same global “style scope”, and can be styled with global stylesheets (either `<link rel="stylesheet"> or `<style>` elements), using regular CSS selectors.
+On a regular website, all elements are inside the same global “style scope”, and can be styled with global stylesheets (either `<link rel="stylesheet">` or `<style>` elements), using regular CSS selectors.
 
 #### Global styles
 
