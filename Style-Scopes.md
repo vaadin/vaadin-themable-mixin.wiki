@@ -77,8 +77,19 @@ Read the “Stylable Shadow Parts” documentation to learn more about the selec
 
 # Writing Styles for Local Scope
 
-Writing styles in the global scope is easy, as you can just add a new `<link rel="stylesheet">` or a new `<style>` element anywhere on the page.
+## Property inheritance
 
-Currently, the only things that can affect styles inside a shadow DOM’s local scope are properties that are inherited, either by default, like `font-family` or all [CSS Custom Properties](https://www.w3.org/TR/css-variables/), or explicitly by the custom element, using the `inherit` property value.
+Currently, the only CSS that can affect styles inside a shadow DOM’s local scope are properties that are inherited. Properties can be inherited by default, like `font-family` or all [CSS Custom Properties](https://www.w3.org/TR/css-variables/), or explicitly by the custom element, using the `inherit` property value.
 
-The web platform doesn’t currently provide any way to write selectors in the global scope that would match elements in a local scope (Oct 2017). There’s a CSS spec proposal that will add that, but for now we need workaround this limitation using proprietary solutions.
+```css
+:host {
+  background-color: inherit;
+}
+```
+
+## Selector matching
+
+The web platform doesn’t currently provide a way to write selectors in the global scope that would match elements in a local scope (Oct 2017). There’s a [CSS spec proposal](http://tabatkins.github.io/specs/css-shadow-parts/) that will add that, but for now, we need to work around this limitation using proprietary solutions, like Vaadin’s [`ThemableMixin`](https://github.com/vaadin/vaadin-themable-mixin).
+
+## Themable Mixin
+
