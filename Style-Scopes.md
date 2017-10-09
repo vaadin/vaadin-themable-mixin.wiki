@@ -68,7 +68,7 @@ Then we get the same result as with the global stylesheet:
 If we wanted to move the border to the actual text input element, we would need to inspect the shadow DOM hierarchy and see which selector would match that particular element. For `<vaadin-text-field>`, the correct selector would be `[part="input-field"]`:
 
 ```html
-#shadow-root (open)
+#shadow-root
   <style>
     [part="input-field"] {
       border: 1px solid gray;
