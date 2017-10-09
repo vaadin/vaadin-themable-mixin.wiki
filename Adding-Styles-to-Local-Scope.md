@@ -29,4 +29,4 @@ Polymer elements extending [`ThemableMixin`](https://github.com/vaadin/vaadin-th
 ```
 
 ## Read next:
-- [Stylable Shadow Parts](https://github.com/vaadin/vaadin-themable-mixin/wiki/Stylable-Shadow-Parts): learn about the selectors you can use in the local style scope
+- [Stylable Shadow Parts](https://github.com/vaadin/vaadin-themable-mixin/wiki/Stylable-Shadow-Parts): learn about the selectors you can safely use in the local style scope of themable elements
