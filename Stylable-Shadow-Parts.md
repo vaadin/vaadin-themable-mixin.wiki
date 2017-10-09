@@ -9,6 +9,10 @@ The stylable elements have the `part` attribute, which gives the elements a desc
 #### Example: stylable parts of vaadin-text-field
 ![](https://www.dropbox.com/s/g6l4xzujk8k7wda/vaadin-text-field-parts.png?raw=1)
 
+## How do I know what parts are available?
+
+The stylable parts of each Vaadin element are listed in their API documentation. See the [API documentation for vaadin-text-field](https://vaadin.com/elements/vaadin-text-field/html-api/elements/Vaadin.TextFieldElement#styling) for example.
+
 ## Supported selectors
 
 ### :host
@@ -29,7 +33,7 @@ The stylable elements (marked with a `part` attribute) should only be targeted u
 
 Use `part~="..."` to match a part which might have multiple names, for example the cells inside a `<vaadin-grid>` which can have multiple names like `"cell"` and `"body-cell"`.
 
-You can use this type of attribute selector in all cases, it’ll work for parts with only one name as well.
+You can use this kind of attribute selector in all cases, if you want to be safe. It will work for parts with only one name as well.
 
 ```css
 [part~="cell"] {
