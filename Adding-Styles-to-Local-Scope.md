@@ -131,3 +131,5 @@ This approach is used by the built-in variations in Vaadin themes (Valo and Mate
 
 ## Read next
 - [Stylable Shadow Parts](https://github.com/vaadin/vaadin-themable-mixin/wiki/Stylable-Shadow-Parts): learn about the selectors you can safely use in the local style scope of themable elements
+
+You might also want to check [Polymer’s styling documentation](https://www.polymer-project.org/2.0/docs/devguide/style-shadow-dom)
