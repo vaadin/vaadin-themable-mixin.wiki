@@ -1,5 +1,5 @@
 With the introduction of Shadow DOM, styles on a webpage can be divided into two groups: 
-1. Styles affecting elements in the global scope, i.e. traditional styles
+1. Styles affecting elements in the [global scope](https://github.com/vaadin/vaadin-themable-mixin/wiki/Style-Scopes#global-style-scope), i.e. traditional styles
 2. Styles affecting elements inside a local scope, i.e. styles inside a shadow DOM
 
 ## Global Style Scope
