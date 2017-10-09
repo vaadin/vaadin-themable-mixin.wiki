@@ -1,4 +1,4 @@
-# Global Style Scope
+## Global Style Scope
 
 On a regular website, all elements are inside the same global style scope, and can be styled with global stylesheets (either `<link rel="stylesheet">` or `<style>` elements), using regular CSS selectors.
 
@@ -19,7 +19,7 @@ And it would produce the following result:
 
 ![](https://www.dropbox.com/s/4lkvmuudludhey4/vaadin-text-field-border.png?raw=1)
 
-# Local Style Scope (Shadow DOM)
+## Local Style Scope (Shadow DOM)
 
 Styling Web Components (or custom elements to be more precise), which use shadow DOM, is different from styling regular websites.
 
