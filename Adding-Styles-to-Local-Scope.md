@@ -1,4 +1,4 @@
-Read the “Styles Scopes” documentation before continuing.
+*Read the [Styles Scopes](https://github.com/vaadin/vaadin-themable-mixin/wiki/Style-Scopes) documentation before continuing.*
 
 ## Property inheritance
 
