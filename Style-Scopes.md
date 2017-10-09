@@ -74,5 +74,5 @@ If we wanted to move the border to the actual text input element, we would need 
 ![](https://www.dropbox.com/s/9zo4te8pz74oe9q/vaadin-text-field-input-border.png?raw=1)
 
 ## Next steps:
-- Read “Adding Styles to Local Scope” to learn how to inject styles in an element’s local scope
+- Read [Adding Styles to Local Scope](https://github.com/vaadin/vaadin-themable-mixin/wiki/Adding-Styles-to-Local-Scope) to learn how to inject styles in an element’s local scope
 - Read “Stylable Shadow Parts” to learn more about the selectors you can use in the local style scope.
