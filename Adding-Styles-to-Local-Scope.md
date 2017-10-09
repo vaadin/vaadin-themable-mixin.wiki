@@ -8,12 +8,16 @@ Currently, the only global CSS that can affect styles inside a shadow DOM’s lo
 
 #### Example: using a custom property to affect the styles in a local scope
 ```html
-<style>
-  vaadin-combo-box {
-    --vaadin-combo-box-overlay-max-height: 50vh;
-  }
-</style>
+<custom-style>
+  <style>
+    vaadin-combo-box {
+      --vaadin-combo-box-overlay-max-height: 50vh;
+    }
+  </style>
+</custom-style>
 ```
+
+*Note: for cross-browser compatibility, [use the `<custom-style>` element](https://www.polymer-project.org/2.0/docs/devguide/style-shadow-dom#custom-style).
 
 *Note: check the API documentation of each element for the custom properties they expose. See the [API documentation for vaadin-combo-box](https://vaadin.com/elements/vaadin-combo-box/html-api/elements/Vaadin.ComboBoxElement#styling) for example.*
 
