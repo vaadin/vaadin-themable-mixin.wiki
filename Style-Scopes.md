@@ -6,7 +6,7 @@ With the addition of Shadow DOM, styles on a webpage can be divided into two gro
 
 On a regular website, all elements are inside the same global style scope, and can be styled with global stylesheets (either `<link rel="stylesheet">` or `<style>` elements), using regular CSS selectors.
 
-### Example: Global stylesheet
+#### Example: Global stylesheet
 ![](https://www.dropbox.com/s/4nxndstebfjhu4z/vaadin-text-field-light-dom.png?raw=1)
 
 The only thing we can style using global styles is the whole `<vaadin-text-field>` element, but nothing inside it, like the *label* or the *input field*.
@@ -31,7 +31,7 @@ When a custom element has its own shadow DOM, the browser creates a new style sc
 
 The only CSS selectors that can affect the elements inside a shadow DOM need to be in a `<style>` element which is somewhere inside the shadow DOM hierarchy. At the same time, the styles inside a shadow DOM can’t affect elements outside the shadow DOM. The styles are placed in the “local style scope” of the shadow DOM.
 
-### Example: Local style
+#### Example: Local style
 
 ![](https://www.dropbox.com/s/dtl7ha54xnb7un1/vaadin-text-field-shadow-dom.png?raw=1)
 
