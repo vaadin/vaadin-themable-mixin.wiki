@@ -16,7 +16,7 @@ The web platform doesn’t currently provide a way to write selectors in the glo
 
 ## Themable Mixin
 
-Polymer elements extending `ThemabilityMixin` allow you to inject styles into their local scope by defining new [Polymer style modules](https://www.polymer-project.org/2.0/docs/devguide/style-shadow-dom#style-modules) in the global scope. You specify the targeted element using the `theme-for` attribute:
+Polymer elements extending [`ThemableMixin`](https://github.com/vaadin/vaadin-themable-mixin) allow you to inject styles into their local scope by defining new [Polymer style modules](https://www.polymer-project.org/2.0/docs/devguide/style-shadow-dom#style-modules) in the global scope. You specify the targeted element using the `theme-for` attribute:
 
 ```html
 <dom-module id="my-theme-module" theme-for="my-element">
