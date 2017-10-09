@@ -78,7 +78,7 @@ This is the recommended first option for simple situations. If you end up exposi
  2. **Use scoping selectors**  
 This approach is used by the built-in variations in Vaadin themes (Valo and Material), i.e. `theme` attribute. The downside of this approach is that you end up adding the styles to all instances, even though only some instances will need those styles.
 
-#### Example: Exposing new custom properties
+#### Example: expose new custom properties
 ```html
 <!-- Define the theme module (in index.html or in a separate HTML import)-->
 <dom-module id="my-text-field-theme" theme-for="vaadin-text-field">
@@ -105,7 +105,7 @@ This approach is used by the built-in variations in Vaadin themes (Valo and Mate
 </div>
 ```
 
-#### Example: Use scoping selectors
+#### Example: use scoping selectors
 
 ```html
 <!-- Define the theme module (in index.html or in a separate HTML import)-->
