@@ -13,3 +13,5 @@ If you want to make small adjustments or additions to the default theme module (
   </template>
 </dom-module>
 ```
+
+You can use `<style include="...">` to include any other style modules in your theme module as well, if you have some other shared styles you want to include for an element.
