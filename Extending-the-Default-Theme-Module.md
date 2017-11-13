@@ -1,6 +1,6 @@
 When a themable element (i.e. element extending `ThemableMixin`) has one or more custom theme modules defined for it, the default theme is not applied.
 
-If you want to make small adjustments or additions to the default theme module (usually named `element-name-default-theme`) you can include it in your custom theme module explicitly using `<style include="...">`:
+If you want to make small adjustments or additions to the default theme module (named `element-name-default-theme`) you can include it in your custom theme module explicitly using `<style include="...">`:
 
 #### Example: extending the default theme of vaadin-text-field
 ```html
