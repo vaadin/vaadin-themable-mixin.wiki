@@ -1,4 +1,4 @@
-Learn how to style and theme Polymer elements which use ThemableMixin, including all Vaadin Elements.
+Learn how to style and theme Polymer elements that use `ThemableMixin`, including all Vaadin Elements.
 
 ### Main topics
 
