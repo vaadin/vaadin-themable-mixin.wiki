@@ -10,8 +10,5 @@ Learn how to style and theme Polymer elements that use `ThemableMixin`, includin
 ### Additional topics
 - [Extending the Default Theme Module](https://github.com/vaadin/vaadin-themable-mixin/wiki/Extending-the-Default-Theme-Module)
 
-### Examples
-- *Work in progress*
-
 #### External resources
 - [Polymer styling documentation](https://www.polymer-project.org/2.0/docs/devguide/style-shadow-dom)
